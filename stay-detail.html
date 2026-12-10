@@ -870,9 +870,20 @@ function renderDetailReviews(){
 renderDetailReviews();
 /* ---------- "write a review" — pending-approval flow, mirrors Aparthanem ---------- */
 document.getElementById('reviewCta').style.display = 'flex';
-document.getElementById('reviewCtaNote').textContent = ui.reviewPending;
-document.getElementById('writeReviewBtnText').textContent = '✍️ ' + ui.writeReview;
-document.getElementById('writeReviewBtn').href = apt.reviewFormUrl || '#';
+const GOOGLE_REVIEW_CTA = {
+  en: { note: 'Stayed with us? A short Google review helps other travellers find us.', btn: 'Review us on Google' },
+  tr: { note: 'Bizde kaldınız mı? Kısa bir Google yorumu, başka gezginlerin bizi bulmasına yardım eder.', btn: "Google'da yorum yapın" },
+  ru: { note: 'Останавливались у нас? Короткий отзыв в Google помогает другим путешественникам найти нас.', btn: 'Оставить отзыв в Google' },
+  ar: { note: 'أقمت لدينا؟ تقييم قصير على Google يساعد المسافرين الآخرين في العثور علينا.', btn: 'قيّمنا على Google' }
+};
+const reviewCtaText = apt.placeId ? (GOOGLE_REVIEW_CTA[lang] || GOOGLE_REVIEW_CTA.en) : null;
+document.getElementById('reviewCtaNote').textContent = reviewCtaText ? reviewCtaText.note : ui.reviewPending;
+document.getElementById('writeReviewBtnText').textContent = '✍️ ' + (reviewCtaText ? reviewCtaText.btn : ui.writeReview);
+// Yorum düğmesi doğrudan bu dairenin Google "yorum yaz" penceresini açar (Google yorum sayısını artırmak için, 10.12.2026)
+document.getElementById('writeReviewBtn').href = apt.placeId
+  ? 'https://search.google.com/local/writereview?placeid=' + encodeURIComponent(apt.placeId)
+  : (apt.reviewFormUrl || '#');
+document.getElementById('writeReviewBtn').rel = 'noopener';
 
 /* ---------- Google reviews: static copy in google-reviews.js (no Maps/Places API, no cost).
    Rating row uses the manually entered Google rating from the sheet (googleStatsFor). ---------- */
