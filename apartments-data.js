@@ -583,7 +583,7 @@ const APARTMENTS = [
     waNumber: "905063335154",
     placeId: "ChIJ3RiwVtO5yhQRRaVjIifPWnc", // real Google Business Profile — pulls live Google reviews
     bedrooms: 2, beds: 3, baths: 1, guests: 4,
-    priceFrom: 60, currency: "€",
+    priceFrom: 130, currency: "€",
     rating: null, reviewCount: null, // fill with real Airbnb numbers e.g. rating: 4.92, reviewCount: 38 — leave null to hide the stars row
     mapQuery: "Evliya Çelebi, Bedrettin Sk. No:2, 34430 Beyoğlu/İstanbul", // replace with the exact address for a precise map pin
     reviewFormUrl: "https://forms.gle/PTC9PhAuCbswFZUh9", // same form for all 5, or one per apartment
@@ -595,20 +595,22 @@ const APARTMENTS = [
       en: {
         location: "Taksim · Galata",
         name: "Golden Horn Hidden Heaven",
-        shortDesc: "Beautifully preserved Galata apartment where breathtaking Golden Horn views meet timeless elegance. A true retreat blending history, comfort, and an unbeatable location.",
-        longDesc: "A quieter, more intimate apartment tucked into a beautifully preserved Galata building. The Golden Horn view is the highlight. Comfortably fits couples or small families, and the location keeps you a short walk from Galata Tower and the metro.",
+        shortDesc: "Newly renovated luxury apartment with a sweeping Golden Horn view, steps from Galata Tower. A calm, private retreat in a historic Galata building.",
+        longDesc: "Fully renovated in December 2026, Golden Horn Hidden Heaven is our most refined apartment. The living room frames a sweeping view over the Golden Horn, the two bedrooms are calm and quiet, and the historic Galata building gives it a private, special feel. Galata Tower, Beyoğlu's best restaurants and rooftop bars, and the metro are all a short walk away. Made for couples and small families who want a stay in Istanbul to remember.",
         reviews: [
           {name:"Jessica", text:"Loved our stay. The view was magical to wake up to. Location was great — close to Galata Tower and a metro line with lots of nearby restaurants. Beds were very comfy.", stars:5},
           {name:"Oliver", text:"Great communication from the host, very responsive. The area is a great location with lots of cafes and supermarkets nearby. Flat was exactly as described. Would stay again.", stars:5}
         ]
       },
       tr: { name: "Haliç'in Gizli Cenneti", location: "Taksim · Galata",
-        shortDesc: "Nefes kesen Haliç manzaralarının zamansız zarafetle buluştuğu, güzelce korunmuş Galata dairesi. Tarih, konfor ve eşsiz konumu bir arada sunan gerçek bir sığınak." },
+        shortDesc: "Galata Kulesi'nin hemen yanında, geniş Haliç manzaralı, baştan sona yenilenmiş lüks daire. Tarihi bir Galata binasında sakin ve size özel bir kaçamak.",
+        longDesc: "Aralık 2026'da baştan sona yenilenen Haliç'in Gizli Cenneti, en özenli dairemiz. Salon geniş bir Haliç manzarasına açılıyor, iki yatak odası sakin ve sessiz; tarihi Galata binası ise daireye özel bir hava katıyor. Galata Kulesi, Beyoğlu'nun en iyi restoranları ve teras barları ile metro birkaç dakikalık yürüme mesafesinde. İstanbul'da unutulmaz bir konaklama isteyen çiftler ve küçük aileler için." },
       ru: { location: "Taksim · Galata", name: "Тайный рай на Золотом Роге",
-        shortDesc: "Прекрасно сохранившиеся апартаменты в Галате с захватывающим видом на Золотой Рог. История, комфорт и непревзойдённое расположение." },
+        shortDesc: "Полностью обновлённые роскошные апартаменты с панорамным видом на Золотой Рог, в шаге от Галатской башни. Тихое уединённое место в историческом доме Галаты.",
+        longDesc: "Апартаменты полностью обновлены в декабре 2026 года — это самые изысканные из наших квартир. Из гостиной открывается широкий вид на Золотой Рог, две спальни тихие и уютные, а исторический дом Галаты придаёт им особую атмосферу. Галатская башня, лучшие рестораны и террасы-бары Бейоглу и метро — в нескольких минутах пешком. Для пар и небольших семей, которые хотят незабываемого отдыха в Стамбуле." },
       ar: { location: "تقسيم · غلطة", name: "الجنّة الخفية على القرن الذهبي",
-        shortDesc: "شقة في غلطة محفوظة بعناية، تلتقي فيها إطلالات القرن الذهبي الخلّابة بالأناقة الخالدة. ملاذ حقيقي يجمع بين التاريخ والراحة وموقع لا يُضاهى.",
-        longDesc: "شقة أكثر هدوءاً وخصوصية في مبنى محفوظ بعناية في غلطة، وأبرز ما فيها إطلالة القرن الذهبي. تناسب الأزواج والعائلات الصغيرة، وموقعها على بُعد مسافة قصيرة سيراً من برج غلطة ومحطة المترو." }
+        shortDesc: "شقة فاخرة مجدّدة بالكامل بإطلالة واسعة على القرن الذهبي، على بُعد خطوات من برج غلطة. ملاذ هادئ وخاص في مبنى تاريخي في غلطة.",
+        longDesc: "جُدّدت هذه الشقة بالكامل في ديسمبر 2026، وهي الأكثر رقيّاً بين شققنا. تطلّ غرفة المعيشة على منظر واسع للقرن الذهبي، وغرفتا النوم هادئتان ومريحتان، ويمنحها المبنى التاريخي في غلطة طابعاً خاصاً ومميزاً. برج غلطة وأفضل مطاعم بيوغلو وبارات الأسطح ومحطة المترو على بُعد دقائق سيراً. مثالية للأزواج والعائلات الصغيرة الباحثين عن إقامة لا تُنسى في إسطنبول." }
     }
   },
 
